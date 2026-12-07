@@ -100,12 +100,6 @@ Everything profiled for Apple is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/apple/](https://apis.io/graphqls/apple/apple-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -236,11 +230,20 @@ Postman and Open Collection request collections.
 - [Apple App Store Connect Apps Beta Testers API](https://apis.io/collections/apple/postman-apple-beta-testers-api/)
 - [Apple App Store Connect Apps Builds API](https://apis.io/collections/apple/postman-apple-builds-api/)
 
-#### Governance rules (2)
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Apple Apps Api Phrasing Overlay](https://apis.io/overlays/apple/apple-apps-api-phrasing-overlay/)
+- [Apple Beta Testers Api Phrasing Overlay](https://apis.io/overlays/apple/apple-beta-testers-api-phrasing-overlay/)
+- [Apple Builds Api Phrasing Overlay](https://apis.io/overlays/apple/apple-builds-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Apple — jsonschema rules](https://apis.io/rules/apple/apple-jsonschema-spectral-rules/)
+- [Apple API Rules](https://apis.io/rules/apple/apple-rules/)
 - [Apple API Rules](https://apis.io/rules/apple/apple-spectral-rules/)
 
 #### Security (3)
@@ -278,6 +281,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://developer.apple.com/support/)
 - [Changelog](https://developer.apple.com/documentation/updates)
 - [Blog](https://developer.apple.com/news/)
+- [Security](https://security.apple.com/bounty/guidelines/)
 - [Terms of service](https://developer.apple.com/terms/)
 - [Privacy policy](https://www.apple.com/legal/privacy/)
 - [GitHub](https://github.com/apple)
